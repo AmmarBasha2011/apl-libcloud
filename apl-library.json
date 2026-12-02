@@ -1,0 +1,20 @@
+{
+  "name": "libcloud",
+  "package": "apache-libcloud",
+  "version": "1.0.0",
+  "title": "مكتبة libcloud — واجهة موحدة للسحابات للغة APL",
+  "description": "واجهة موحدة للسحابات. كلمات عربية للغة APL تلف حزمة libcloud.",
+  "entry": "libcloud_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "apache-libcloud"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "libcloud"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-libcloud"
+}
